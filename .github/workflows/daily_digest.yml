@@ -1,12 +1,12 @@
 name: Weekly AI/ML News Digest
 
 on:
-  schedule:
+  # schedule:
     # Runs every day at 7:00 AM UTC to accumulate articles.
     # On SEND_DAY (set in config.py), it also sends the email.
     #
     # To change the send TIME, edit the hour below (0–23 UTC):
-    - cron: "0 7 * * *"
+    # - cron: "0 7 * * *"
   workflow_dispatch:   # Manual trigger from the Actions tab
 
 permissions:
